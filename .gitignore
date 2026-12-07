@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Puzzle inputs (Advent of Code asks that inputs not be shared publicly)
+data/
+
+# OS / editor clutter
+.DS_Store
+*.log

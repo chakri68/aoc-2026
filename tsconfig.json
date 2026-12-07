@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    // Node 22 supports ES2024 natively
+    "target": "ES2024",
+    "lib": [
+      "ES2024",
+      // Set.prototype.union/intersection/difference/etc. (ES2025; Node 22 has them)
+      "ESNext.Collection"
+    ],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": [
+      "node"
+    ],
+    // Files run directly via Node's type stripping, so tsc only type-checks
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "erasableSyntaxOnly": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true
+  },
+  "include": [
+    "**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
